@@ -69,3 +69,4 @@ onlyBuiltDependencies:
 
 ignoredBuiltDependencies:
     - unrs-resolver
+trustLockfile: true
